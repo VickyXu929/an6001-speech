@@ -2,9 +2,6 @@ import gradio as gr
 import os
 from groq import Groq
 
-from google.colab import userdata
-
-
 # Groq API
 client = Groq(api_key=userdata.get('GROQ_API_KEY'))
 
@@ -125,6 +122,6 @@ with gr.Blocks() as demo:
     )
   
     if __name__ == '__main__':
-    demo.launch(server_name='0.0.0.0', server_port=int(os.environ['PORT']) if 'PORT' in os.environ else None)
+        demo.launch(server_name='0.0.0.0', server_port=int(os.environ['PORT']) if 'PORT' in os.environ else None)
 
 
